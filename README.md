@@ -1,6 +1,6 @@
 # Facial Recognition Attendance System
 
-A Python-based attendance tracking system using facial recognition, built as part of an HND Computing project.
+A Python-based attendance tracking system using facial recognition, rebuilt as part of my HND Computer Science Project.
 
 ## Overview
 Automatically marks student attendance by recognising faces via webcam in real time. Student data and face encodings are stored persistently on AWS S3, with attendance records kept in a local SQLite database.
