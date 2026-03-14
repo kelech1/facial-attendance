@@ -1,4 +1,3 @@
-# main.py
 from database import init_db
 from enrolment import enrol_student
 from recognition import run_attendance_session
